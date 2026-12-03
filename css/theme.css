@@ -1,0 +1,198 @@
+/* ==========================================================================
+   CryptoSim Pro — Theme Tokens & Base Typography (Binance-style palette)
+   ========================================================================== */
+
+:root {
+    /* Core Surface Palette — Binance Dark */
+    --bg-body: #0b0e11;
+    --bg-deep: #0b0e11;
+    --bg-panel: #181a20;
+    --bg-panel-elevated: #1e2329;
+    --bg-header: #181a20;
+    --bg-input: #2b3139;
+    --bg-input-focus: #2b3139;
+    --bg-hover: #2b3139;
+    --bg-row-hover: #2b3139;
+
+    /* Borders & Dividers */
+    --border-subtle: #2b3139;
+    --border-custom: #2b3139;
+    --border-strong: #474d57;
+
+    /* Text Hierarchy */
+    --text-main: #eaecef;
+    --text-secondary: #b7bdc6;
+    --text-muted: #848e9c;
+    --text-faint: #5e6673;
+
+    /* Brand & Trading Semantics */
+    --accent: #f0b90b;
+    --accent-btn: #fcd535;
+    --accent-hover: #f8d12f;
+    --accent-soft: rgba(240, 185, 11, 0.12);
+    --accent-text-on: #202630;
+
+    --buy: #0ecb81;
+    --buy-hover: #32d993;
+    --buy-soft: rgba(14, 203, 129, 0.12);
+    --buy-depth: rgba(14, 203, 129, 0.12);
+
+    --sell: #f6465d;
+    --sell-hover: #ff707e;
+    --sell-soft: rgba(246, 70, 93, 0.12);
+    --sell-depth: rgba(246, 70, 93, 0.12);
+
+    --info: #3b82f6;
+    --info-soft: rgba(59, 130, 246, 0.15);
+    --purple: #b385f8;
+    --purple-soft: rgba(179, 133, 248, 0.15);
+
+    /* Chart Specific */
+    --chart-bg: #181a20;
+    --chart-grid: rgba(132, 142, 156, 0.08);
+    --chart-axis: #2b3139;
+    --chart-text: #848e9c;
+    --chart-crosshair: rgba(132, 142, 156, 0.6);
+
+    /* Scrollbars & Controls */
+    --scrollbar-track: transparent;
+    --scrollbar-thumb: #474d57;
+    --slider-track: #474d57;
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 3px 12px rgba(0, 0, 0, 0.35);
+
+    --font-ui: 'IBM Plex Sans', 'BinancePlex', Arial, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body.light-mode {
+    /* Binance Light */
+    --bg-body: #eef0f2;
+    --bg-deep: #fafafa;
+    --bg-panel: #ffffff;
+    --bg-panel-elevated: #ffffff;
+    --bg-header: #ffffff;
+    --bg-input: #f5f5f5;
+    --bg-input-focus: #f5f5f5;
+    --bg-hover: #f5f5f5;
+    --bg-row-hover: #f5f5f5;
+
+    --border-subtle: #eaecef;
+    --border-custom: #eaecef;
+    --border-strong: #d5d9de;
+
+    --text-main: #1e2329;
+    --text-secondary: #474d57;
+    --text-muted: #707a8a;
+    --text-faint: #929aa5;
+
+    --accent: #c99400;
+    --accent-btn: #fcd535;
+    --accent-hover: #f0b90b;
+    --accent-soft: rgba(240, 185, 11, 0.14);
+    --accent-text-on: #202630;
+
+    --buy: #03a66d;
+    --buy-hover: #02c07e;
+    --buy-soft: rgba(3, 166, 109, 0.1);
+    --buy-depth: rgba(3, 166, 109, 0.1);
+
+    --sell: #cf304a;
+    --sell-hover: #e0405a;
+    --sell-soft: rgba(207, 48, 74, 0.1);
+    --sell-depth: rgba(207, 48, 74, 0.1);
+
+    --chart-bg: #ffffff;
+    --chart-grid: rgba(30, 35, 41, 0.06);
+    --chart-axis: #eaecef;
+    --chart-text: #707a8a;
+    --chart-crosshair: rgba(30, 35, 41, 0.4);
+
+    --scrollbar-thumb: #d5d9de;
+    --slider-track: #d5d9de;
+    --shadow-lg: 0 8px 32px rgba(30, 35, 41, 0.14);
+    --shadow-md: 0 3px 12px rgba(30, 35, 41, 0.08);
+}
+
+/* Base Reset & Typography */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    font-family: var(--font-ui);
+    font-size: 12px;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button, input, select {
+    font-family: inherit;
+}
+
+/* Binance uses its proportional UI font with tabular figures for all numbers */
+.mono {
+    font-family: var(--font-ui);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Semantic Utility Classes */
+.bg-body { background-color: var(--bg-body); }
+.bg-deep { background-color: var(--bg-deep); }
+.bg-panel { background-color: var(--bg-panel); }
+.bg-elevated { background-color: var(--bg-panel-elevated); }
+.bg-header { background-color: var(--bg-header); }
+.bg-input { background-color: var(--bg-input); }
+.border-subtle { border-color: var(--border-subtle); }
+.border-custom { border-color: var(--border-custom); }
+.border-strong { border-color: var(--border-strong); }
+
+.text-main { color: var(--text-main); }
+.text-secondary { color: var(--text-secondary); }
+.text-muted { color: var(--text-muted); }
+.text-faint { color: var(--text-faint); }
+.text-accent { color: var(--accent); }
+.text-buy { color: var(--buy); }
+.text-sell { color: var(--sell); }
+.text-info { color: var(--info); }
+
+.bg-accent { background-color: var(--accent); }
+.bg-accent-soft { background-color: var(--accent-soft); }
+.bg-buy { background-color: var(--buy); }
+.bg-buy-soft { background-color: var(--buy-soft); }
+.bg-sell { background-color: var(--sell); }
+.bg-sell-soft { background-color: var(--sell-soft); }
+.bg-info-soft { background-color: var(--info-soft); }
+
+/* Scrollbars */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type=number] {
+    -moz-appearance: textfield;
+}
